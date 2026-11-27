@@ -1,4 +1,4 @@
-# Discretized Quadratic Integrate-And-Fire Neuron Model For Direct Training Of Spiking Neural Networks
+# Discretized Quadratic Integrate-and-Fire Neuron Model for Deep Spiking Neural Networks
 
 ## Requirements
 
