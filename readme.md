@@ -25,3 +25,5 @@ We have included the batch scripts required to recreate our results within the `
 These scripts detail the computational resources and command line arguments used to run each experiment.
 
 Each experiment can be run using the corresponding bash script.
+
+`src/run.sh` also contains various model training configurations.
