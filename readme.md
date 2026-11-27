@@ -1,5 +1,9 @@
 # Discretized Quadratic Integrate-and-Fire Neuron Model for Deep Spiking Neural Networks
 
+> [!NOTE]
+> This is the official repository for our paper, **"Discretized Quadratic Integrate-and-Fire Neuron Model for Deep Spiking Neural Networks,"** accepted for publication in Elsevier's *Neural Networks* journal.
+>
+> This repository contains the official implementation of our discretized QIF neuron model, along with the training configurations and experimental scripts necessary to reproduce the results presented in our paper.
 ## Requirements
 
 ### Anaconda
